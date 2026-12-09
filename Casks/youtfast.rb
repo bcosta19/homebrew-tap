@@ -1,6 +1,6 @@
 cask "youtfast" do
-  version "0.13.0"
-  sha256 "dd1888cae9bc7e47560d6376d5187acec586de2c6fbfb048d6f9d235b592b337"
+  version "0.13.1"
+  sha256 "dabaa1aca9a7d2d2236cbb1870a720522a39c088df44d1c0a7786a6fcd787bca"
 
   url "https://github.com/bcosta19/youtfast/releases/download/v#{version}/youtfast-v#{version}-aarch64-apple-darwin.zip"
   name "YouTFast"
